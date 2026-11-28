@@ -2,6 +2,10 @@
 
 # Cyber Hunter Lab v2 — bancada OpenCode e auditoria estática de ZIP
 
+<!-- vercel-demo:start -->
+<p align="center"><a href="https://cyber-hunter-lab-integrated-v2.vercel.app"><img src="https://img.shields.io/badge/Abrir_o_site-cyber--hunter--lab--integrated--v2.vercel.app-22D3EE?logo=vercel&logoColor=white&labelColor=0B1220" alt="Abrir o site cyber-hunter-lab-integrated-v2.vercel.app"></a></p>
+<!-- vercel-demo:end -->
+
 Plataforma web em **Next.js** que combina a bancada de desenvolvimento **OpenUI Code Code** (interface para o agente **OpenCode**, com gateway **9Router**) a um laboratório de **auditoria estática de segurança** para projetos enviados em ZIP. O módulo de segurança analisa arquivos e configurações sem executar o conteúdo do ZIP.
 
 > Versão anterior à v1.1. A versão com login obrigatório, cofre de credenciais cifrado e testes automatizados está em [cyberhuntlab-v1-1-0--2-](https://github.com/ticarollamas-arch/cyberhuntlab-v1-1-0--2-).
